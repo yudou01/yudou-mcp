@@ -1,10 +1,12 @@
 # YUDOU · Shanghai Office Leasing Data (MCP)
 
+[![mcptry](https://mcptry.com/badge/io.github.yudou01/yudou-shanghai-office-leasing-mcp)](https://mcptry.com/servers/io.github.yudou01/yudou-shanghai-office-leasing-mcp) [![MCP Registry](https://img.shields.io/badge/Registry-io.github.yudou01%2Fyudou--shanghai--office--leasing--mcp-blue)](https://registry.modelcontextprotocol.io)
+
 Live Shanghai commercial-property data for AI agents, by EZONE (Shanghai Yizhongyi Property Management).
 
 - **Endpoint:** `https://ezoneyizhongyi.com/mcp` (Streamable HTTP, no API key, CORS open)
 - **Coverage:** 3,162 office buildings · 31,595 listings (31,501 currently available) · all 16 Shanghai districts
-- **Tools:** 18
+- **Tools:** 18 — every tool carries MCP `annotations` (`readOnlyHint` / `destructiveHint` / `idempotentHint` / `openWorldHint`) and a fully described input schema (v1.3.0); 16 read-only, 2 lead-submitting (`submit_office_demand`, `schedule_visit`)
 
 | Layer | Tools |
 |---|---|
