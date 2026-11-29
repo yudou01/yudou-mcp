@@ -1,0 +1,8 @@
+{
+  "name": "yudou-shanghai-office-leasing-mcp",
+  "version": "1.2.0",
+  "description": "YUDOU by EZONE — live Shanghai office-leasing data for AI agents: 3,162 buildings, 31,595 listings, 18 MCP tools (search, rent & all-in cost calculation, comparison, due diligence, market index, demand submission, site-visit booking). Zero commission for tenants.",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://ezoneyizhongyi.com/mcp.html"
+}
