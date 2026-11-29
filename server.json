@@ -1,26 +1,25 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yudou01/yudou-shanghai-office-leasing-mcp",
-  "description": "YUDOU by EZONE — live Shanghai office-leasing data for AI agents: 3,162 buildings, 31,595 listings, 18 MCP tools (search, rent & all-in cost calculation, comparison, due diligence, market index, demand submission, site-visit booking). Zero commission for tenants.",
+  "title": "YUDOU · Shanghai Office Leasing Data",
+  "description": "Shanghai office-leasing MCP: 3,162 buildings, 31,595 listings, 18 tools for AI agents.",
   "repository": {
     "url": "https://github.com/yudou01/yudou-mcp",
     "source": "github"
   },
   "version": "1.2.0",
-  "packages": [
-    {
-      "registryType": "mcpb",
-      "registryBaseUrl": "https://ezoneyizhongyi.com/mcp",
-      "transport": {
-        "type": "streamable-http"
-      }
-    }
-  ],
+  "packages": [],
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://ezoneyizhongyi.com/mcp"
     }
   ],
-  "websiteUrl": "https://ezoneyizhongyi.com/mcp.html"
+  "websiteUrl": "https://ezoneyizhongyi.com/mcp.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yudou01/yudou-mcp/main/icon.png",
+      "mimeType": "image/png"
+    }
+  ]
 }
